@@ -1,0 +1,29 @@
+# Pratyaksh Kumar Singh — Software Engineer & AI/ML Specialist
+
+> Software Engineer at Nagarro specializing in Autonomous AI Agents, Model Context Protocol (MCP), GenAI domain fine-tuning, and Azure Databricks ETL Lakehouse architectures. Graduate of University of Petroleum and Energy Studies (UPES, May 2025). Research background at IIT Kharagpur and IBM.
+
+## Professional Experience
+- **Nagarro** (Oct 2026 – Present): Software Engineer — Autonomous AI Agents, custom MCP servers, FastAPI microservices, domain LLM fine-tuning, prompt engineering. 35% reduction in manual turnaround, 25% improvement in model accuracy.
+- **Nagarro** (July 2025 – Oct 2026): Associate Software Engineer — Azure Databricks, PySpark, Azure Data Lake, Azure SQL. Built 50+ GB/day ETL pipelines, reduced query runtime by 40% with partition pruning.
+- **Indian Institute of Technology (IIT), Kharagpur** (Oct 2024): Research Intern — Generative Adversarial Networks (GANs) for image generation, RAG for domain query relevance. Top 5% merit in AI4ICPS.
+- **IBM** (June 2024 – July 2024): Project Intern — LSTM and CNN predictive maintenance framework with 95% accuracy and 30% reduction in repair costs.
+
+## Technical Skills
+- **AI & Machine Learning**: Gemini, Claude, Groq, Llama, Imagen 4, RAG, Embeddings, Semantic Search, Prompt Engineering, Agent Pipelines, Evals & Guardrails, PyTorch, TensorFlow, OpenCV, Scikit-learn.
+- **Big Data & Cloud**: Azure Databricks, PySpark, Azure Data Lake, Azure SQL, AWS Cloud, Docker, Kubernetes, Snowflake, CI/CD.
+- **Languages**: Python, TypeScript, Java, SQL, C/C++, Bash.
+- **Web & Backend**: FastAPI, Next.js, React, Django, Node.js, Express.
+
+## Certifications & Accreditations
+- Databricks Certified Generative AI Associate
+- Databricks Certified Data Engineer Associate
+- Microsoft Certified Azure AI Engineer Associate (AI-102)
+- AWS Academy Cloud Foundations Graduate
+- IIT Kharagpur Top 5% Merit — AI4ICPS
+- Udemy: Reimagine Software Development Life Cycle (SDLC) with AI
+
+## Contact & Links
+- GitHub: https://github.com/pratyakshks
+- LinkedIn: https://www.linkedin.com/in/pratyaksh-kumar-singh/
+- Email: pratyakshsk12@gmail.com
+- Website: https://pratyakshks.github.io
