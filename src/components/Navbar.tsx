@@ -41,18 +41,18 @@ export default function Navbar({ onOpenCmd }: NavbarProps) {
       {/* Command Palette Trigger */}
       <button
         onClick={onOpenCmd}
-        className="flex items-center gap-2.5 px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-400 text-xs hover:border-zinc-700 hover:text-zinc-200 transition-colors"
+        className="flex items-center gap-2 px-2.5 sm:px-3 py-1.5 rounded-lg bg-zinc-900 border border-zinc-800 text-zinc-400 text-xs hover:border-zinc-700 hover:text-zinc-200 transition-colors shrink-0"
       >
         <Search className="w-3.5 h-3.5 text-zinc-400" />
         <span className="hidden md:inline">Search commands, projects, docs...</span>
         <span className="md:hidden">Search</span>
-        <kbd className="px-1.5 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-[10px] font-mono text-zinc-400">
+        <kbd className="hidden sm:inline-block px-1.5 py-0.5 rounded bg-zinc-800 border border-zinc-700 text-[10px] font-mono text-zinc-400">
           ⌘K
         </kbd>
       </button>
 
       {/* Header Actions */}
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <a
           href={personal.github}
           target="_blank"
@@ -64,14 +64,14 @@ export default function Navbar({ onOpenCmd }: NavbarProps) {
         </a>
         <Link
           href="/resume/"
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 text-xs font-mono transition-colors"
+          className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-zinc-300 text-xs font-mono transition-colors whitespace-nowrap"
         >
           <FileText className="w-3.5 h-3.5 text-cyan-400" />
           <span className="hidden sm:inline">Resume</span>
         </Link>
         <button
           onClick={copyEmail}
-          className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-zinc-100 hover:bg-white text-zinc-950 font-semibold text-xs transition-colors"
+          className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-zinc-100 hover:bg-white text-zinc-950 font-semibold text-xs transition-colors whitespace-nowrap"
         >
           {copied ? <Check className="w-3.5 h-3.5 text-emerald-600" /> : <Mail className="w-3.5 h-3.5" />}
           <span>{copied ? "Copied" : "Copy Email"}</span>

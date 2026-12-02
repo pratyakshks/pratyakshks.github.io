@@ -21,10 +21,11 @@ export default function ResumePage() {
         <div className="flex items-center gap-3">
           <Link
             href="/"
-            className="flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors px-2.5 py-1.5 rounded-lg bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700"
+            className="flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors px-2.5 py-1.5 rounded-lg bg-zinc-900/80 border border-zinc-800 hover:border-zinc-700 whitespace-nowrap"
           >
-            <ArrowLeft className="w-3.5 h-3.5" />
-            <span>Back to Portfolio</span>
+            <ArrowLeft className="w-3.5 h-3.5 shrink-0" />
+            <span className="sm:hidden">Back</span>
+            <span className="hidden sm:inline">Back to Portfolio</span>
           </Link>
         </div>
 
@@ -32,10 +33,11 @@ export default function ResumePage() {
           <button
             type="button"
             onClick={() => window.print()}
-            className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 text-xs font-mono font-medium transition-colors"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/40 text-cyan-300 text-xs font-mono font-medium transition-colors whitespace-nowrap"
           >
-            <Printer className="w-3.5 h-3.5 text-cyan-400" />
-            <span>Print / Save PDF</span>
+            <Printer className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
+            <span className="sm:hidden">Save PDF</span>
+            <span className="hidden sm:inline">Print / Save PDF</span>
           </button>
 
           <ThemeToggle />
@@ -61,7 +63,7 @@ export default function ResumePage() {
             <h1 className="font-heading font-bold text-2xl sm:text-3xl text-white tracking-tight print:text-black print:text-2xl">
               {personal.name}
             </h1>
-            <div className="flex flex-wrap items-center justify-center gap-x-2.5 gap-y-1.5 mt-2 text-xs text-zinc-300 print:text-zinc-800">
+            <div className="flex flex-wrap items-center justify-center gap-x-3 sm:gap-x-2.5 gap-y-1.5 mt-2 text-xs text-zinc-300 print:text-zinc-800">
               <a
                 href={personal.linkedin}
                 target="_blank"
@@ -71,7 +73,7 @@ export default function ResumePage() {
                 <Linkedin className="w-3.5 h-3.5 text-sky-400 print:text-black" />
                 <span>LinkedIn</span>
               </a>
-              <span className="text-zinc-600 print:text-zinc-400">|</span>
+              <span className="hidden sm:inline text-zinc-600 print:inline print:text-zinc-400">|</span>
               <a
                 href={`mailto:${personal.email}`}
                 className="inline-flex items-center gap-1 hover:text-cyan-400 transition-colors underline decoration-zinc-600 underline-offset-2 print:text-black print:no-underline"
@@ -79,7 +81,7 @@ export default function ResumePage() {
                 <Mail className="w-3.5 h-3.5 text-red-400 print:text-black" />
                 <span>{personal.email}</span>
               </a>
-              <span className="text-zinc-600 print:text-zinc-400">|</span>
+              <span className="hidden sm:inline text-zinc-600 print:inline print:text-zinc-400">|</span>
               <a
                 href={personal.github}
                 target="_blank"

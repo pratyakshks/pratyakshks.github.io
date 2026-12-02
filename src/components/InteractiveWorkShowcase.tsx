@@ -146,25 +146,25 @@ export default function InteractiveWorkShowcase() {
           <div className="lg:col-span-7 rounded-xl border border-zinc-800 bg-zinc-950/80 overflow-hidden shadow-2xl">
             
             {/* Console Toolbar */}
-            <div className="flex items-center justify-between px-4 py-3 bg-zinc-900/90 border-b border-zinc-800">
-              <div className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-red-500/80" />
-                <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80" />
-                <span className="w-2.5 h-2.5 rounded-full bg-green-500/80" />
-                <span className="font-mono text-xs text-zinc-400 ml-2">mcp-agent-orchestrator</span>
+            <div className="flex items-center justify-between gap-2 px-4 py-3 bg-zinc-900/90 border-b border-zinc-800">
+              <div className="flex items-center gap-2 min-w-0">
+                <span className="w-2.5 h-2.5 rounded-full bg-red-500/80 shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-full bg-yellow-500/80 shrink-0" />
+                <span className="w-2.5 h-2.5 rounded-full bg-green-500/80 shrink-0" />
+                <span className="font-mono text-xs text-zinc-400 ml-1 sm:ml-2 truncate">mcp-agent-orchestrator</span>
               </div>
 
               {/* View Switcher: Terminal vs Code */}
-              <div className="flex items-center gap-1 bg-zinc-800/70 p-0.5 rounded-md border border-zinc-700/60 text-xs font-mono">
+              <div className="flex items-center gap-1 bg-zinc-800/70 p-0.5 rounded-md border border-zinc-700/60 text-xs font-mono shrink-0">
                 <button
                   onClick={() => setMcpViewMode("terminal")}
-                  className={`px-2 py-0.5 rounded ${mcpViewMode === "terminal" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
+                  className={`px-2 py-0.5 rounded whitespace-nowrap ${mcpViewMode === "terminal" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
                 >
                   Live Run
                 </button>
                 <button
                   onClick={() => setMcpViewMode("code")}
-                  className={`px-2 py-0.5 rounded ${mcpViewMode === "code" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
+                  className={`px-2 py-0.5 rounded whitespace-nowrap ${mcpViewMode === "code" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
                 >
                   Source Code
                 </button>
@@ -252,21 +252,21 @@ export default function InteractiveWorkShowcase() {
                 </div>
 
                 {/* Console Action Buttons */}
-                <div className="flex items-center justify-between mt-4">
+                <div className="flex flex-wrap items-center justify-between gap-2.5 mt-4">
                   <button
                     onClick={runAgent}
                     disabled={agentRunning}
-                    className="flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-cyan-400 hover:from-cyan-400 hover:to-cyan-300 disabled:opacity-50 text-zinc-950 font-semibold text-xs transition-all shadow-[0_0_16px_rgba(6,182,212,0.25)] hover:shadow-[0_0_24px_rgba(6,182,212,0.4)]"
+                    className="flex items-center justify-center gap-2 px-3.5 sm:px-4 py-2 rounded-lg bg-gradient-to-r from-cyan-500 to-cyan-400 hover:from-cyan-400 hover:to-cyan-300 disabled:opacity-50 text-zinc-950 font-semibold text-xs whitespace-nowrap transition-all shadow-[0_0_16px_rgba(6,182,212,0.25)] hover:shadow-[0_0_24px_rgba(6,182,212,0.4)]"
                   >
-                    <Play className="w-3.5 h-3.5 fill-zinc-950" />
-                    <span>{agentRunning ? "Orchestrating Agent Loop..." : "Execute Autonomous Agent"}</span>
+                    <Play className="w-3.5 h-3.5 fill-zinc-950 shrink-0" />
+                    <span>{agentRunning ? "Orchestrating..." : "Execute Autonomous Agent"}</span>
                   </button>
 
                   <button
                     onClick={resetAgent}
-                    className="flex items-center gap-1.5 text-zinc-400 hover:text-zinc-200 text-xs transition-colors"
+                    className="flex items-center gap-1.5 px-2.5 py-2 rounded-lg text-zinc-400 hover:text-zinc-200 text-xs whitespace-nowrap shrink-0 transition-colors"
                   >
-                    <RotateCcw className="w-3.5 h-3.5" />
+                    <RotateCcw className="w-3.5 h-3.5 shrink-0" />
                     <span>Clear Terminal</span>
                   </button>
                 </div>
@@ -366,22 +366,22 @@ async def query_enterprise_rag(req: QueryRequest) -> dict:
           <div className="lg:col-span-7 rounded-xl border border-zinc-800 bg-zinc-950/80 overflow-hidden shadow-2xl">
             
             {/* Toolbar */}
-            <div className="flex items-center justify-between px-4 py-3 bg-zinc-900/90 border-b border-zinc-800">
-              <div className="flex items-center gap-2">
-                <Activity className="w-4 h-4 text-cyan-400" />
-                <span className="font-mono text-xs text-zinc-300 font-semibold">azure-databricks-cluster-telemetry</span>
+            <div className="flex items-center justify-between gap-2 px-4 py-3 bg-zinc-900/90 border-b border-zinc-800">
+              <div className="flex items-center gap-2 min-w-0">
+                <Activity className="w-4 h-4 text-cyan-400 shrink-0" />
+                <span className="font-mono text-xs text-zinc-300 font-semibold truncate">azure-databricks-cluster-telemetry</span>
               </div>
 
-              <div className="flex items-center gap-1 bg-zinc-800/70 p-0.5 rounded-md border border-zinc-700/60 text-xs font-mono">
+              <div className="flex items-center gap-1 bg-zinc-800/70 p-0.5 rounded-md border border-zinc-700/60 text-xs font-mono shrink-0">
                 <button
                   onClick={() => setDatabricksViewMode("telemetry")}
-                  className={`px-2 py-0.5 rounded ${databricksViewMode === "telemetry" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
+                  className={`px-2 py-0.5 rounded whitespace-nowrap ${databricksViewMode === "telemetry" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
                 >
                   Simulator
                 </button>
                 <button
                   onClick={() => setDatabricksViewMode("code")}
-                  className={`px-2 py-0.5 rounded ${databricksViewMode === "code" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
+                  className={`px-2 py-0.5 rounded whitespace-nowrap ${databricksViewMode === "code" ? "bg-zinc-700 text-white font-semibold" : "text-zinc-400 hover:text-white"}`}
                 >
                   PySpark Code
                 </button>
@@ -421,26 +421,26 @@ async def query_enterprise_rag(req: QueryRequest) -> dict:
                       <button
                         type="button"
                         onClick={() => setIsOptimized(true)}
-                        className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium transition-all duration-200 ${
+                        className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium whitespace-nowrap transition-all duration-200 ${
                           isOptimized
                             ? "bg-cyan-500/15 text-cyan-300 border border-cyan-500/40 shadow-[0_0_12px_rgba(6,182,212,0.18)]"
                             : "text-zinc-400 hover:text-zinc-200 border border-transparent"
                         }`}
                       >
-                        <Zap className={`w-3.5 h-3.5 ${isOptimized ? "text-cyan-400 fill-cyan-400/30" : "text-zinc-500"}`} />
+                        <Zap className={`w-3.5 h-3.5 shrink-0 ${isOptimized ? "text-cyan-400 fill-cyan-400/30" : "text-zinc-500"}`} />
                         <span>Optimized</span>
                       </button>
 
                       <button
                         type="button"
                         onClick={() => setIsOptimized(false)}
-                        className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium transition-all duration-200 ${
+                        className={`flex-1 sm:flex-initial flex items-center justify-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-mono font-medium whitespace-nowrap transition-all duration-200 ${
                           !isOptimized
                             ? "bg-amber-500/15 text-amber-300 border border-amber-500/40 shadow-[0_0_12px_rgba(245,158,11,0.18)]"
                             : "text-zinc-400 hover:text-zinc-200 border border-transparent"
                         }`}
                       >
-                        <Database className={`w-3.5 h-3.5 ${!isOptimized ? "text-amber-400" : "text-zinc-500"}`} />
+                        <Database className={`w-3.5 h-3.5 shrink-0 ${!isOptimized ? "text-amber-400" : "text-zinc-500"}`} />
                         <span>Baseline Scan</span>
                       </button>
                     </div>
@@ -475,7 +475,7 @@ async def query_enterprise_rag(req: QueryRequest) -> dict:
                 </div>
 
                 {/* Simulated Telemetry Stats Grid */}
-                <div className="grid grid-cols-3 gap-3 pt-2">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
                   <div className="p-3.5 rounded-xl bg-zinc-900/40 border border-zinc-800/80 text-center relative overflow-hidden group hover:border-zinc-700/80 transition-colors">
                     <div className={`absolute top-0 left-0 right-0 h-0.5 ${isOptimized ? "bg-cyan-500/50" : "bg-amber-500/50"}`} />
                     <span className="text-[10px] text-zinc-400 uppercase font-mono tracking-wider block">Cluster Runtime</span>

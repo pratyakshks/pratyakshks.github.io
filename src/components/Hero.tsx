@@ -10,8 +10,8 @@ export default function Hero() {
   return (
     <section id="hero" className="max-w-5xl mx-auto px-4 sm:px-8 pt-16 pb-12">
       {/* Live Availability Status */}
-      <div className="flex items-center gap-2 mb-4">
-        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
+      <div className="flex items-start sm:items-center gap-2 mb-4">
+        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse shrink-0 mt-1 sm:mt-0" />
         <span className="font-mono text-xs text-zinc-400 uppercase tracking-wider">
           Software Engineer &bull; Nagarro &bull; Available for AI &amp; Software Engineer Roles
         </span>
